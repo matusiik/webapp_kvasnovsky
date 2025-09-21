@@ -1,6 +1,6 @@
 # webapp_kvasnovsky
 WEB APP
-ktoré časti ste riešili s pomocou AI:
+ktoré časti stve riešili s pomocou AI:
 V tomto JS kóde som sa snažil urobiť najväčšiu časť sám, samozrejme som si pomáhal AI, ale to len ak som vážne niečo nevedel a následne som si to nechal aj vysvetliť aby som všetkému pochopil.
 
 ako ste si správnosť overili:
